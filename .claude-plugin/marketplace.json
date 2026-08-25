@@ -1,0 +1,36 @@
+{
+  "name": "dashboard-system-kit",
+  "owner": {
+    "name": "Hayato Katayama"
+  },
+  "metadata": {
+    "description": "A single-plugin marketplace for dashboard-system-kit: a guided workflow that asks your tech stack first, then applies UI/UX standards, feature-completeness checks, and a mandatory security review to every dashboard or internal system you build."
+  },
+  "plugins": [
+    {
+      "name": "dashboard-system-kit",
+      "source": "./",
+      "description": "Guided workflow for building high-precision dashboards and internal systems: forces a tech-stack decision up front, then applies UI/UX standards, feature-completeness checks, and a mandatory OWASP-based security review before anything ships.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Hayato Katayama"
+      },
+      "license": "MIT",
+      "keywords": [
+        "dashboard",
+        "system-builder",
+        "ui-ux",
+        "accessibility",
+        "security",
+        "owasp",
+        "gas",
+        "google-apps-script",
+        "react",
+        "vue",
+        "python"
+      ],
+      "category": "development",
+      "strict": false
+    }
+  ]
+}
